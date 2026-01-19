@@ -1,0 +1,13 @@
+package in.chatapp.controller;
+
+import org.springframework.stereotype.Controller;
+
+import in.chatapp.model.ChatMessage;
+
+@Controller
+public class ChatController {
+	
+	public ChatMessage sendMessages(ChatMessage message) {
+		
+	}
+}

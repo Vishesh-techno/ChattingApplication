@@ -1,0 +1,15 @@
+package in.chatapp.controller;
+
+import org.springframework.messaging.handler.annotation.MessageMapping;
+import org.springframework.stereotype.Controller;
+
+import in.chatapp.model.ChatMessage;
+
+@Controller
+public class ChatController {
+	
+	@MessageMapping("/sendMessage")
+	public ChatMessage sendMessages(ChatMessage message) {
+		return message;
+	}
+}

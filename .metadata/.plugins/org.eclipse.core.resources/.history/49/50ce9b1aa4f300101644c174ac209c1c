@@ -1,0 +1,5 @@
+package in.chatapp.config;
+
+public class WebSocketConfig {
+
+}

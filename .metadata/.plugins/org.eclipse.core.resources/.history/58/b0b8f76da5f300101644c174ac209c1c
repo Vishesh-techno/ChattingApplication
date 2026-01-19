@@ -1,0 +1,5 @@
+package in.chatapp.model;
+
+public class ChatMessage {
+
+}
